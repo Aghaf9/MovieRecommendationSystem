@@ -1,0 +1,30 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Trained models
+*.pth
+*.pt
+*.pkl
+*.joblib
+
+# System files
+.DS_Store
